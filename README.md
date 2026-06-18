@@ -127,6 +127,10 @@ bukan aplikasi yang di-deploy. Setiap dokumen:
 | 08 Patterns | selesai |
 | 09 Referensi | selesai |
 
+## URLs
+
+- **GitHub repo**: https://github.com/Elfares24/Cloudflare
+
 ## Sumber utama
 
 - Cloudflare Developer Docs: https://developers.cloudflare.com/
